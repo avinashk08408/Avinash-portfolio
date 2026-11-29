@@ -1,5 +1,5 @@
 import "./About.css";
-const profileImage = `${import.meta.env.BASE_URL}assets/avinash-about.webp;
+const profileImage = `${import.meta.env.BASE_URL}assets/avinash-about.webp`;
 
 const statistics = [
   ["4+", "Projects"],
